@@ -1,10 +1,10 @@
-# Projektarbeit Maschinenbautechniker
+# Lern-App Digitale Transformation
 
 ## 📚 Prüfungstrainer Digitale Transformation
 
 Lern-App mit **361 Fragen** (336 Multiple Choice, 25 Karteikarten) – ausschließlich zu den im Lehrbrief *Digitale Transformation* markierten Stellen.
 
-**▶ App öffnen:** https://96gdk4fmw8-arch.github.io/Projektarbeit-Maschinenbautechniker/lernapp/
+**▶ App öffnen:** https://96gdk4fmw8-arch.github.io/lernapp-digitale-transformation/lernapp/
 
 - Kostenlos, läuft offline, beim ersten Öffnen einmalig Passwort eingeben
 - Auf dem Handy als App installierbar (iPhone: Teilen → „Zum Home-Bildschirm“, Android: Menü ⋮ → „App installieren“)
